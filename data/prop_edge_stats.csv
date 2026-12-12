@@ -18660,7 +18660,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034163,J.Martin,Jacob Martin,DE,DL,2026,1,REG,TEN,NYJ,0,0,0,0,,0,0,0,0,0,0,0
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,1,REG,SF,LA,0,0,0,0,,0,0,0,0,0,0,0
 00-0034248,E.Campbell,Elijah Campbell,DB,DB,2026,1,REG,NYG,DAL,0,0,0,0,,0,0,0,0,0,0,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,1,REG,LV,MIA,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,1,REG,LV,MIA,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,1,REG,HOU,BUF,0,0,0,0,,0,0,0,0,0,0,0
 00-0034285,Z.Sieler,Zach Sieler,DE,DL,2026,1,REG,MIA,LV,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,1,REG,WAS,PHI,0,0,0,0,,0,0,0,0,0,0,0
@@ -18760,7 +18760,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0035269,M.Gay,Matt Gay,K,SPEC,2026,1,REG,LV,MIA,0,0,0,0,,0,0,0,0,0,0,0
 00-0035272,A.Van Ginkel,Andrew Van Ginkel,OLB,LB,2026,1,REG,MIN,GB,0,0,0,0,,0,0,0,0,0,0,0
 00-0035276,B.Cashman,Blake Cashman,LB,LB,2026,1,REG,MIN,GB,0,0,0,0,,0,0,0,0,0,0,0
-00-0035277,M.Jackson,Mike Jackson,CB,DB,2026,1,REG,CAR,CHI,0,0,0,0,,0,0,0,0,0,0,0
+00-0035277,M.Jackson,Michael Jackson,CB,DB,2026,1,REG,CAR,CHI,0,0,0,0,,0,0,0,0,0,0,0
 00-0035279,C.Omenihu,Charles Omenihu,DE,DL,2026,1,REG,WAS,PHI,0,0,0,0,,0,0,0,0,0,0,0
 00-0035280,J.Bailey,Jake Bailey,P,SPEC,2026,1,REG,ATL,PIT,0,0,0,0,,0,0,0,0,0,0,0
 00-0035286,C.Holcomb,Cole Holcomb,LB,LB,2026,1,REG,PIT,ATL,0,0,0,0,,0,0,0,0,0,0,0
@@ -19785,7 +19785,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,2,REG,SF,MIA,0,0,0,0,,0,0,0,0,0,0,0
 00-0034234,P.Ford,Poona Ford,DT,DL,2026,2,REG,LA,NYG,0,0,0,0,,0,0,0,0,0,0,0
 00-0034248,E.Campbell,Elijah Campbell,DB,DB,2026,2,REG,NYG,LA,0,0,0,0,,0,0,0,0,0,0,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,2,REG,LV,LAC,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,2,REG,LV,LAC,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,2,REG,HOU,CIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034285,Z.Sieler,Zach Sieler,DE,DL,2026,2,REG,MIA,SF,0,0,0,0,,0,0,0,0,0,0,0
 00-0034320,K.Street,Kentavius Street,DE,DL,2026,2,REG,CHI,MIN,0,0,0,0,,0,0,0,0,0,0,0
@@ -19878,7 +19878,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0035269,M.Gay,Matt Gay,K,SPEC,2026,2,REG,LV,LAC,0,0,0,0,,0,0,0,0,0,0,0
 00-0035272,A.Van Ginkel,Andrew Van Ginkel,OLB,LB,2026,2,REG,MIN,CHI,0,0,0,0,,0,0,0,0,0,0,0
 00-0035276,B.Cashman,Blake Cashman,LB,LB,2026,2,REG,MIN,CHI,0,0,0,0,,0,0,0,0,0,0,0
-00-0035277,M.Jackson,Mike Jackson,CB,DB,2026,2,REG,CAR,ATL,0,0,0,0,,0,0,0,0,0,0,0
+00-0035277,M.Jackson,Michael Jackson,CB,DB,2026,2,REG,CAR,ATL,0,0,0,0,,0,0,0,0,0,0,0
 00-0035279,C.Omenihu,Charles Omenihu,DE,DL,2026,2,REG,WAS,DAL,0,0,0,0,,0,0,0,0,0,0,0
 00-0035280,J.Bailey,Jake Bailey,P,SPEC,2026,2,REG,ATL,CAR,0,0,0,0,,0,0,0,0,0,0,0
 00-0035286,C.Holcomb,Cole Holcomb,LB,LB,2026,2,REG,PIT,NE,0,0,0,0,,0,0,0,0,0,0,0
@@ -20897,7 +20897,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034234,P.Ford,Poona Ford,DT,DL,2026,3,REG,LA,DEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034248,E.Campbell,Elijah Campbell,DB,DB,2026,3,REG,NYG,TEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034272,M.Valdes-Scantling,Marquez Valdes-Scantling,WR,WR,2026,3,REG,LAC,BUF,0,0,0,0,,0,0,0,1,0,0,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,3,REG,LV,NO,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,3,REG,LV,NO,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,3,REG,HOU,IND,0,0,0,0,,0,0,0,0,0,0,0
 00-0034285,Z.Sieler,Zach Sieler,DE,DL,2026,3,REG,MIA,KC,0,0,0,0,,0,0,0,0,0,0,0
 00-0034333,D.Payne,Daron Payne,NT,DL,2026,3,REG,WAS,SEA,0,0,0,0,,0,0,0,0,0,0,0
@@ -20988,7 +20988,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0035269,M.Gay,Matt Gay,K,SPEC,2026,3,REG,LV,NO,0,0,0,0,,0,0,0,0,0,0,0
 00-0035272,A.Van Ginkel,Andrew Van Ginkel,OLB,LB,2026,3,REG,MIN,TB,0,0,0,0,,0,0,0,0,0,0,0
 00-0035276,B.Cashman,Blake Cashman,LB,LB,2026,3,REG,MIN,TB,0,0,0,0,,0,0,0,0,0,0,0
-00-0035277,M.Jackson,Mike Jackson,CB,DB,2026,3,REG,CAR,CLE,0,0,0,0,,0,0,0,0,0,0,0
+00-0035277,M.Jackson,Michael Jackson,CB,DB,2026,3,REG,CAR,CLE,0,0,0,0,,0,0,0,0,0,0,0
 00-0035279,C.Omenihu,Charles Omenihu,DE,DL,2026,3,REG,WAS,SEA,0,0,0,0,,0,0,0,0,0,0,0
 00-0035280,J.Bailey,Jake Bailey,P,SPEC,2026,3,REG,ATL,GB,0,0,0,0,,0,0,0,0,0,0,0
 00-0035286,C.Holcomb,Cole Holcomb,LB,LB,2026,3,REG,PIT,CIN,0,0,0,0,,0,0,0,0,0,0,0
@@ -22009,7 +22009,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,4,REG,SF,DEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034234,P.Ford,Poona Ford,DT,DL,2026,4,REG,LA,PHI,0,0,0,0,,0,0,0,0,0,0,0
 00-0034272,M.Valdes-Scantling,Marquez Valdes-Scantling,WR,WR,2026,4,REG,LAC,SEA,0,0,0,0,,0,0,0,1,0,0,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,4,REG,LV,KC,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,4,REG,LV,KC,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,4,REG,HOU,DAL,0,0,0,0,,0,0,0,0,0,0,0
 00-0034285,Z.Sieler,Zach Sieler,DE,DL,2026,4,REG,MIA,MIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,4,REG,WAS,IND,0,0,0,0,,0,0,0,0,0,0,0
@@ -23103,7 +23103,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,5,REG,SF,SEA,0,0,0,0,,0,0,0,0,0,0,0
 00-0034234,P.Ford,Poona Ford,DT,DL,2026,5,REG,LA,BUF,0,0,0,0,,0,0,0,0,0,0,0
 00-0034272,M.Valdes-Scantling,Marquez Valdes-Scantling,WR,WR,2026,5,REG,LAC,DEN,0,0,0,0,,0,0,0,3,2,22,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,5,REG,LV,NE,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,5,REG,LV,NE,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,5,REG,HOU,TEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034285,Z.Sieler,Zach Sieler,DE,DL,2026,5,REG,MIA,CIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,5,REG,WAS,NYG,0,0,0,0,,0,0,0,0,0,0,0
@@ -24163,7 +24163,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,6,REG,SF,WAS,0,0,0,0,,0,0,0,0,0,0,0
 00-0034234,P.Ford,Poona Ford,DT,DL,2026,6,REG,LA,ARI,0,0,0,0,,0,0,0,0,0,0,0
 00-0034248,E.Campbell,Elijah Campbell,DB,DB,2026,6,REG,NYG,NO,0,0,0,0,,0,0,0,0,0,0,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,6,REG,LV,BUF,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,6,REG,LV,BUF,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,6,REG,HOU,JAX,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,6,REG,WAS,SF,0,0,0,0,,0,0,0,0,0,0,0
 00-0034320,K.Street,Kentavius Street,DE,DL,2026,6,REG,CHI,ATL,0,0,0,0,,0,0,0,0,0,0,0
@@ -26089,7 +26089,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034162,J.Scott,J.K. Scott,P,SPEC,2026,8,REG,LAC,LA,0,0,0,0,,0,0,0,0,0,0,0
 00-0034163,J.Martin,Jacob Martin,DE,DL,2026,8,REG,TEN,CIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034270,T.Conklin,Tyler Conklin,TE,TE,2026,8,REG,DET,MIN,0,0,0,0,,0,0,0,1,1,7,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,8,REG,LV,NYJ,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,8,REG,LV,NYJ,0,0,0,0,,0,0,0,0,0,0,0
 00-0034277,D.Elliott,DeShon Elliott,SAF,DB,2026,8,REG,PIT,CLE,0,0,0,0,,0,0,0,0,0,0,0
 00-0034285,Z.Sieler,Zach Sieler,DE,DL,2026,8,REG,MIA,NE,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,8,REG,WAS,PHI,0,0,0,0,,0,0,0,0,0,0,0
@@ -27079,7 +27079,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,9,REG,SF,LV,0,0,0,0,,0,0,0,0,0,0,0
 00-0034248,E.Campbell,Elijah Campbell,DB,DB,2026,9,REG,NYG,PHI,0,0,0,0,,0,0,0,0,0,0,0
 00-0034270,T.Conklin,Tyler Conklin,TE,TE,2026,9,REG,DET,MIA,0,0,0,0,,0,0,0,1,0,0,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,9,REG,LV,SF,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,9,REG,LV,SF,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,9,REG,HOU,LAC,0,0,0,0,,0,0,0,0,0,0,0
 00-0034285,Z.Sieler,Zach Sieler,DE,DL,2026,9,REG,MIA,DET,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,9,REG,WAS,LA,0,0,0,0,,0,0,0,0,0,0,0
@@ -28106,7 +28106,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034163,J.Martin,Jacob Martin,DE,DL,2026,10,REG,TEN,JAX,0,0,0,0,,0,0,0,0,0,0,0
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,10,REG,SF,DAL,0,0,0,0,,0,0,0,0,0,0,0
 00-0034248,E.Campbell,Elijah Campbell,DB,DB,2026,10,REG,NYG,WAS,0,0,0,0,,0,0,0,0,0,0,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,10,REG,LV,SEA,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,10,REG,LV,SEA,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,10,REG,HOU,CLE,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,10,REG,WAS,NYG,0,0,0,0,,0,0,0,0,0,0,0
 00-0034350,U.Nwosu,Uchenna Nwosu,LB,LB,2026,10,REG,SEA,LV,0,0,0,0,,0,0,0,0,0,0,0
@@ -29083,7 +29083,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,11,REG,SF,MIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034248,E.Campbell,Elijah Campbell,DB,DB,2026,11,REG,NYG,JAX,0,0,0,0,,0,0,0,0,0,0,0
 00-0034270,T.Conklin,Tyler Conklin,TE,TE,2026,11,REG,DET,TB,0,0,0,0,,0,0,0,1,1,18,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,11,REG,LV,DEN,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,11,REG,LV,DEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,11,REG,HOU,IND,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,11,REG,WAS,CIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0034348,C.Sutton,Courtland Sutton,WR,WR,2026,11,REG,DEN,LV,0,0,0,0,,0,0,0,2,0,0,0
@@ -29149,7 +29149,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0035269,M.Gay,Matt Gay,K,SPEC,2026,11,REG,LV,DEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0035272,A.Van Ginkel,Andrew Van Ginkel,OLB,LB,2026,11,REG,MIN,SF,0,0,0,0,,0,0,0,0,0,0,0
 00-0035276,B.Cashman,Blake Cashman,LB,LB,2026,11,REG,MIN,SF,0,0,0,0,,0,0,0,0,0,0,0
-00-0035277,M.Jackson,Mike Jackson,CB,DB,2026,11,REG,CAR,BAL,0,0,0,0,,0,0,0,0,0,0,0
+00-0035277,M.Jackson,Michael Jackson,CB,DB,2026,11,REG,CAR,BAL,0,0,0,0,,0,0,0,0,0,0,0
 00-0035279,C.Omenihu,Charles Omenihu,DE,DL,2026,11,REG,WAS,CIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0035286,C.Holcomb,Cole Holcomb,LB,LB,2026,11,REG,PIT,PHI,0,0,0,0,,0,0,0,0,0,0,0
 00-0035316,K.Elliss,Kaden Elliss,LB,LB,2026,11,REG,NO,CHI,0,0,0,0,,0,0,0,0,0,0,0
@@ -29998,7 +29998,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0034163,J.Martin,Jacob Martin,DE,DL,2026,12,REG,TEN,JAX,0,0,0,0,,0,0,0,0,0,0,0
 00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2026,12,REG,SF,SEA,0,0,0,0,,0,0,0,0,0,0,0
 00-0034270,T.Conklin,Tyler Conklin,TE,TE,2026,12,REG,DET,CHI,0,0,0,0,,0,0,0,1,1,9,0
-00-0034275,F.Fatukasi,Foley Fatukasi,DT,DL,2026,12,REG,LV,CLE,0,0,0,0,,0,0,0,0,0,0,0
+00-0034275,F.Fatukasi,Folorunso Fatukasi,DT,DL,2026,12,REG,LV,CLE,0,0,0,0,,0,0,0,0,0,0,0
 00-0034278,T.Smith,Tremon Smith,CB,DB,2026,12,REG,HOU,BAL,0,0,0,0,,0,0,0,0,0,0,0
 00-0034302,F.Luvu,Frankie Luvu,LB,LB,2026,12,REG,WAS,ARI,0,0,0,0,,0,0,0,0,0,0,0
 00-0034348,C.Sutton,Courtland Sutton,WR,WR,2026,12,REG,DEN,PIT,0,0,0,0,,0,0,0,8,1,4,0
@@ -30081,7 +30081,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0035262,D.Tranquill,Drue Tranquill,LB,LB,2026,12,REG,KC,BUF,0,0,0,0,,0,0,0,0,0,0,0
 00-0035269,M.Gay,Matt Gay,K,SPEC,2026,12,REG,LV,CLE,0,0,0,0,,0,0,0,0,0,0,0
 00-0035272,A.Van Ginkel,Andrew Van Ginkel,OLB,LB,2026,12,REG,MIN,ATL,0,0,0,0,,0,0,0,0,0,0,0
-00-0035277,M.Jackson,Mike Jackson,CB,DB,2026,12,REG,CAR,TB,0,0,0,0,,0,0,0,0,0,0,0
+00-0035277,M.Jackson,Michael Jackson,CB,DB,2026,12,REG,CAR,TB,0,0,0,0,,0,0,0,0,0,0,0
 00-0035279,C.Omenihu,Charles Omenihu,DE,DL,2026,12,REG,WAS,ARI,0,0,0,0,,0,0,0,0,0,0,0
 00-0035280,J.Bailey,Jake Bailey,P,SPEC,2026,12,REG,ATL,MIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0035316,K.Elliss,Kaden Elliss,LB,LB,2026,12,REG,NO,CIN,0,0,0,0,,0,0,0,0,0,0,0
@@ -31157,7 +31157,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0035261,T.Pollard,Tony Pollard,RB,RB,2026,13,REG,TEN,WAS,0,0,0,0,,37,105,0,2,1,2,0
 00-0035262,D.Tranquill,Drue Tranquill,LB,LB,2026,13,REG,KC,LA,0,0,0,0,,0,0,0,0,0,0,0
 00-0035264,J.Stidham,Jarrett Stidham,QB,QB,2026,13,REG,DEN,MIA,1,2,14,0,,2,-2,0,0,0,0,0
-00-0035277,M.Jackson,Mike Jackson,CB,DB,2026,13,REG,CAR,MIN,0,0,0,0,,0,0,0,0,0,0,0
+00-0035277,M.Jackson,Michael Jackson,CB,DB,2026,13,REG,CAR,MIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0035279,C.Omenihu,Charles Omenihu,DE,DL,2026,13,REG,WAS,TEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0035280,J.Bailey,Jake Bailey,P,SPEC,2026,13,REG,ATL,DET,0,0,0,0,,0,0,0,0,0,0,0
 00-0035316,K.Elliss,Kaden Elliss,LB,LB,2026,13,REG,NO,GB,0,0,0,0,,0,0,0,0,0,0,0
