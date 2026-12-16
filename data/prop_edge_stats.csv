@@ -19571,7 +19571,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041037,D.Boston,Denzel Boston,WR,WR,2026,1,REG,CLE,JAX,0,0,0,0,,0,0,0,4,2,59,1
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,1,REG,WAS,PHI,0,0,0,0,,0,0,0,4,4,64,1
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,1,REG,NYG,DAL,0,0,0,0,,0,0,0,4,2,25,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,1,REG,IND,BAL,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,1,REG,IND,BAL,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,1,REG,ATL,PIT,0,0,0,0,,0,0,0,0,0,0,0
 00-0041045,A.Regis,Albert Regis,DT,DL,2026,1,REG,JAX,CLE,0,0,0,0,,0,0,0,0,0,0,0
 00-0041046,D.Orange,Domonique Orange,DT,DL,2026,1,REG,MIN,GB,0,0,0,0,,0,0,0,0,0,0,0
@@ -20664,7 +20664,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,2,REG,WAS,DAL,0,1,0,0,,0,0,0,3,3,24,0
 00-0041041,O.Delp,Oscar Delp,TE,TE,2026,2,REG,NO,BAL,0,0,0,0,,0,0,0,1,1,8,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,2,REG,NYG,LA,0,0,0,0,,0,0,0,6,2,30,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,2,REG,IND,KC,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,2,REG,IND,KC,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,2,REG,ATL,CAR,0,0,0,0,,0,0,0,2,2,14,0
 00-0041045,A.Regis,Albert Regis,DT,DL,2026,2,REG,JAX,DEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0041046,D.Orange,Domonique Orange,DT,DL,2026,2,REG,MIN,CHI,0,0,0,0,,0,0,0,0,0,0,0
@@ -21782,7 +21782,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041037,D.Boston,Denzel Boston,WR,WR,2026,3,REG,CLE,CAR,0,0,0,0,,0,0,0,4,2,41,0
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,3,REG,WAS,SEA,0,0,0,0,,0,0,0,4,2,15,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,3,REG,NYG,TEN,0,0,0,0,,0,0,0,2,2,19,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,3,REG,IND,HOU,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,3,REG,IND,HOU,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,3,REG,ATL,GB,0,0,0,0,,0,0,0,2,1,7,0
 00-0041048,T.Hurst,Ted Hurst III,WR,WR,2026,3,REG,TB,MIN,0,0,0,0,,0,0,0,3,1,40,1
 00-0041049,A.Barber,Austin Barber,OT,OL,2026,3,REG,CLE,CAR,0,0,0,0,,0,0,0,0,0,0,0
@@ -22890,7 +22890,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,4,REG,WAS,IND,0,0,0,0,,0,0,0,8,3,21,0
 00-0041041,O.Delp,Oscar Delp,TE,TE,2026,4,REG,NO,ATL,0,0,0,0,,0,0,0,0,0,0,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,4,REG,NYG,ARI,0,0,0,0,,0,0,0,3,2,52,1
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,4,REG,IND,WAS,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,4,REG,IND,WAS,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,4,REG,ATL,NO,0,0,0,0,,0,0,0,2,2,10,0
 00-0041046,D.Orange,Domonique Orange,DT,DL,2026,4,REG,MIN,MIA,0,0,0,0,,0,0,0,0,0,0,0
 00-0041048,T.Hurst,Ted Hurst III,WR,WR,2026,4,REG,TB,GB,0,0,0,0,,0,0,0,3,2,25,0
@@ -23946,7 +23946,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,5,REG,WAS,NYG,0,0,0,0,,0,0,0,3,3,31,0
 00-0041041,O.Delp,Oscar Delp,TE,TE,2026,5,REG,NO,MIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,5,REG,NYG,WAS,0,0,0,0,,0,0,0,2,2,20,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,5,REG,IND,PIT,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,5,REG,IND,PIT,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,5,REG,ATL,BAL,0,0,0,0,,0,0,0,2,2,15,0
 00-0041049,A.Barber,Austin Barber,OT,OL,2026,5,REG,CLE,NYJ,0,0,0,0,,0,0,0,0,0,0,0
 00-0041050,E.Pregnon,Emmanuel Pregnon,G,OL,2026,5,REG,JAX,PHI,0,0,0,0,,0,0,0,0,0,0,0
@@ -24948,7 +24948,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,6,REG,WAS,SF,0,0,0,0,,0,0,0,4,3,50,0
 00-0041041,O.Delp,Oscar Delp,TE,TE,2026,6,REG,NO,NYG,0,0,0,0,,0,0,0,2,2,10,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,6,REG,NYG,NO,0,0,0,0,,0,0,0,8,2,19,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,6,REG,IND,TEN,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,6,REG,IND,TEN,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,6,REG,ATL,CHI,0,0,0,0,,0,0,0,2,2,9,0
 00-0041048,T.Hurst,Ted Hurst III,WR,WR,2026,6,REG,TB,PIT,0,0,0,0,,0,0,0,6,3,40,0
 00-0041049,A.Barber,Austin Barber,OT,OL,2026,6,REG,CLE,BAL,0,0,0,0,,0,0,0,0,0,0,0
@@ -25899,7 +25899,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041038,D.Ponds,D'Angelo Ponds,CB,DB,2026,7,REG,NYJ,MIA,0,0,0,0,,0,0,0,0,0,0,0
 00-0041041,O.Delp,Oscar Delp,TE,TE,2026,7,REG,NO,PIT,0,0,0,0,,0,0,0,1,1,2,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,7,REG,NYG,HOU,0,0,0,0,,0,0,0,5,4,83,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,7,REG,IND,MIN,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,7,REG,IND,MIN,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,7,REG,ATL,SF,0,0,0,0,,1,8,0,2,1,9,0
 00-0041048,T.Hurst,Ted Hurst III,WR,WR,2026,7,REG,TB,CAR,0,0,0,0,,0,0,0,1,0,0,0
 00-0041049,A.Barber,Austin Barber,OT,OL,2026,7,REG,CLE,TEN,0,0,0,0,,0,0,0,0,0,0,0
@@ -26878,7 +26878,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041037,D.Boston,Denzel Boston,WR,WR,2026,8,REG,CLE,PIT,0,0,0,0,,0,0,0,11,6,37,0
 00-0041039,C.Allen,CJ Allen,LB,LB,2026,8,REG,IND,JAX,0,0,0,0,,0,0,0,0,0,0,0
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,8,REG,WAS,PHI,0,0,0,0,,0,0,0,7,5,54,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,8,REG,IND,JAX,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,8,REG,IND,JAX,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,8,REG,ATL,TB,0,0,0,0,,0,0,0,0,0,0,0
 00-0041046,D.Orange,Domonique Orange,DT,DL,2026,8,REG,MIN,DET,0,0,0,0,,0,0,0,0,0,0,0
 00-0041048,T.Hurst,Ted Hurst III,WR,WR,2026,8,REG,TB,ATL,0,0,0,0,,0,0,0,1,0,0,0
@@ -28889,7 +28889,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041039,C.Allen,CJ Allen,LB,LB,2026,10,REG,IND,MIA,0,0,0,0,,0,0,0,0,0,0,0
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,10,REG,WAS,NYG,0,0,0,0,,0,0,0,2,2,42,1
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,10,REG,NYG,WAS,0,0,0,0,,0,0,0,4,3,62,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,10,REG,IND,MIA,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,10,REG,IND,MIA,0,0,0,0,,0,0,0,0,0,0,0
 00-0041046,D.Orange,Domonique Orange,DT,DL,2026,10,REG,MIN,GB,0,0,0,0,,0,0,0,0,0,0,0
 00-0041052,K.Black,Kaelon Black,RB,RB,2026,10,REG,SF,DAL,0,0,0,0,,11,53,1,2,2,13,0
 00-0041054,Jak.Thomas,Jakobe Thomas,SAF,DB,2026,10,REG,MIN,GB,0,0,0,0,,0,0,0,0,0,0,0
@@ -29785,7 +29785,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,11,REG,WAS,CIN,0,0,0,0,,0,0,0,11,9,122,0
 00-0041041,O.Delp,Oscar Delp,TE,TE,2026,11,REG,NO,CHI,0,0,0,0,,0,0,0,1,1,6,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,11,REG,NYG,JAX,0,0,0,0,,0,0,0,5,2,25,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,11,REG,IND,HOU,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,11,REG,IND,HOU,0,0,0,0,,0,0,0,0,0,0,0
 00-0041046,D.Orange,Domonique Orange,DT,DL,2026,11,REG,MIN,SF,0,0,0,0,,0,0,0,0,0,0,0
 00-0041048,T.Hurst,Ted Hurst III,WR,WR,2026,11,REG,TB,DET,0,0,0,0,,0,0,0,7,5,56,2
 00-0041051,Z.Thomas,Zavion Thomas,WR,WR,2026,11,REG,CHI,NO,0,0,0,0,,1,30,0,3,2,56,0
@@ -30871,7 +30871,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041040,A.Williams,Antonio Williams,WR,WR,2026,12,REG,WAS,ARI,0,0,0,0,,0,0,0,4,4,32,0
 00-0041041,O.Delp,Oscar Delp,TE,TE,2026,12,REG,NO,CIN,0,0,0,0,,0,0,0,1,0,0,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,12,REG,NYG,IND,0,0,0,0,,0,0,0,8,4,140,1
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,12,REG,IND,NYG,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,12,REG,IND,NYG,0,0,0,0,,0,0,0,0,0,0,0
 00-0041046,D.Orange,Domonique Orange,DT,DL,2026,12,REG,MIN,ATL,0,0,0,0,,0,0,0,0,0,0,0
 00-0041048,T.Hurst,Ted Hurst III,WR,WR,2026,12,REG,TB,CAR,0,0,0,0,,0,0,0,6,3,46,0
 00-0041049,A.Barber,Austin Barber,OT,OL,2026,12,REG,CLE,LV,0,0,0,0,,0,0,0,0,0,0,0
@@ -32860,7 +32860,7 @@ player_id,player_name,player_display_name,position,position_group,season,week,se
 00-0041039,C.Allen,CJ Allen,LB,LB,2026,14,REG,IND,PHI,0,0,0,0,,0,0,0,0,0,0,0
 00-0041041,O.Delp,Oscar Delp,TE,TE,2026,14,REG,NO,CAR,0,0,0,0,,0,0,0,1,1,12,0
 00-0041042,M.Fields,Malachi Fields,WR,WR,2026,14,REG,NYG,SEA,0,0,0,0,,0,0,0,4,0,0,0
-00-0041043,A.Haulcy,A.J. Haulcy,SAF,DB,2026,14,REG,IND,PHI,0,0,0,0,,0,0,0,0,0,0,0
+00-0041043,A.Haulcy,AJ Haulcy,SAF,DB,2026,14,REG,IND,PHI,0,0,0,0,,0,0,0,0,0,0,0
 00-0041044,Z.Branch,Zachariah Branch,WR,WR,2026,14,REG,ATL,CLE,0,0,0,0,,0,0,0,5,3,22,0
 00-0041046,D.Orange,Domonique Orange,DT,DL,2026,14,REG,MIN,NE,0,0,0,0,,0,0,0,0,0,0,0
 00-0041048,T.Hurst,Ted Hurst III,WR,WR,2026,14,REG,TB,BAL,0,0,0,0,,0,0,0,9,6,75,2
